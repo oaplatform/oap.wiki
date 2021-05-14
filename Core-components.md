@@ -6,7 +6,7 @@ This part of the reference documentation covers all the pivotal technologies on 
 The chapter covers OAP’s Inversion of Control (IoC) container.
 
 ### 1.1 Service declaration
-An OAP IoC container manages one or more services. To declare service the oap-module config is used, it can be yaml or conf format.
+An OAP IoC container manages one or more services. To declare service the `oap-module` config is used, it can be `.yaml` or `.conf` format.
 Let's see how to declare a simple service.
 
 ```java
@@ -62,7 +62,7 @@ services {
 }
 ```
 
-The above service definition has two mandatory attributes `implementation` and `parameters`. The parameters are the named parameters from the constructor and order is not important. Whereas the `name` attribute is optional and is used to refer to this service as a dependency in the other services (more details in the next section).
+The above service definition has two mandatory attributes `implementation` and `parameters`. The `parameters` are the named parameters from the constructor and order is not important. Whereas the `name` attribute is optional and is used to refer to this service as a dependency in the other services (more details in the next section).
 
 
 ### 1.2 Dependencies
