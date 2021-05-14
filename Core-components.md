@@ -62,10 +62,9 @@ services {
 }
 ```
 
-This instructs the OAP container to create the new service at startup. The above service definition requires you to specify two mandatory attributes `implementation` and `parameters` as we have a non-empty constrictor. The parameters are the named parameters from the constructor and order is not important. The `name` attribute is optional and is used to refer to this service as a dependency in the other services (more details in the next section).
+The above service definition has two mandatory attributes `implementation` and `parameters`. The parameters are the named parameters from the constructor and order is not important. Whereas the `name` attribute is optional and is used to refer to this service as a dependency in the other services (more details in the next section).
 
 
-
-### 1.2 Dependencies and parameters
+### 1.2 Dependencies
 ### 1.3 Service lifecycle
 ### 1.4 Listeners
