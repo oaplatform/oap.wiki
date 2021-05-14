@@ -9,6 +9,8 @@ The chapter covers OAP’s Inversion of Control (IoC) container.
 An OAP IoC container manages one or more services. To declare service the `oap-module` config is used, it can be `.yaml` or `.conf` format.
 Let's see how to declare a simple service.
 
+Create the next java class:
+
 ```java
 package io.xenoss.examples;
 
@@ -28,7 +30,7 @@ public class DBService {
 
 }
 ```
-Then we need to create `oap-module` config with definition of the service above.
+Then we need to create `oap-module` config with the definition of the service above:
 
 For oap-module.yaml
 
