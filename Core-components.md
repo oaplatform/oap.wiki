@@ -47,7 +47,7 @@ services:
 
 For oap-module.conf
 
-```conf
+```ApacheConf
 name = repositories
 
 services {
