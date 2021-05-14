@@ -47,7 +47,7 @@ services:
 
 For oap-module.conf
 
-```ApacheConf
+```Nginx
 name = repositories
 
 services {
