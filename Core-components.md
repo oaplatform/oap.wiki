@@ -1,4 +1,4 @@
-This part of the reference documentation covers all the pivotal technologies on which is build the OAP.
+This part of the documentation covers all the pivotal technologies on which is build the OAP.
 
 
 ## 1. The IoC Container
