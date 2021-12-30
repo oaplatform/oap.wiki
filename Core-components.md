@@ -49,7 +49,7 @@ services:
 
 For oap-module.conf
 
-```hocon
+```Nginx
 name = repositories
 
 services {
