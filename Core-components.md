@@ -71,3 +71,4 @@ The above service definition has two mandatory attributes `implementation` and `
 ### 1.3 Service lifecycle
 ### 1.4 Listeners
 ### 1.5 Remote services
+### 1.6 Extentions
