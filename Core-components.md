@@ -67,8 +67,7 @@ services {
 The above service definition has two mandatory attributes `implementation` and `parameters`. The `parameters` are the named parameters from the constructor and order is not important. Whereas the `name` attribute is optional and is used to refer to this service as a dependency in the other services (more details in the next section).
 
 
-### 1.2 Dependencies
+### 1.2 Modules
 ### 1.3 Service lifecycle
 ### 1.4 Listeners
-### 1.5 Modules
-### 1.6 Remote services
+### 1.5 Remote services
